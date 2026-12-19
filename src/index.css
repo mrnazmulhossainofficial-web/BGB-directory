@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bgb-green: #064E3B;
+  --color-bgb-green-dark: #04392B;
+  --color-bgb-green-soft: #ECFDF5;
+  --color-bgb-gold: #F59E0B;
+  --color-bgb-gold-dark: #B45309;
+  --color-bgb-red: #DC2626;
+  --color-bgb-red-dark: #B91C1C;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle horizontal scrollbar for control strip and tables */
+.clean-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.clean-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.clean-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+.clean-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

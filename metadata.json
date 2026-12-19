@@ -1,0 +1,6 @@
+{
+  "name": "BGB Digital Directory",
+  "description": "Border Guard Bangladesh digital telephone directory, emergency control room quick-dial, unit GPS locator with Google Maps navigation, and interactive unit administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
